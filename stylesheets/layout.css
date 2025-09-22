@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.grey_text {
+  color: grey;
+}
+h1 {
+  font-size: 24px;
+  margin-top: 80px;
+}
+h2 {
+  font-size: 17px;
+}
+h3 {
+  font-size: 15px;
+}
+h4 {
+  font-size: 13px;
+}
+p {
+  font-size: 11px;
+}
+.text_0 {
+  margin-top: 36px;
+}
+.text_2 {
+  margin-top: 52px;
+}
+.img {
+  margin: 90px;
+  margin-bottom: 90px;
+}
+.text_1 {
+  margin-top: 28px;
+}
+.mind {
+  margin-block-end: 52px;
+}
+.regular_text {
+  margin-top: 52px;
+}
